@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace ExampleModule\Entities;
 
-use Espo\Core\Templates\Entities\Base;
+use Atro\Core\Templates\Entities\Base;
 
 /**
  * Test Entity
